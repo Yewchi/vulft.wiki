@@ -15,4 +15,4 @@ Green plane is trigger behaviour limit. Red line in green plane is centered GLOW
 [Allied proximity] - [Enemy known or theoretical proximity] > [AlwaysDoItValue - WinningFactor] will be a logical block to the behaviour.
 
 ### Kill Catch-Up Mechanic (may or may not need hero-killed maths for swing)
-![kill_catch_up_mechanic](https://user-images.githubusercontent.com/1460944/230336048-064d8a5b-755b-475a-8946-5b1dfa3a5a98.png)
+![kill_catch_up_mechanic_win_factor-graph](https://user-images.githubusercontent.com/1460944/230348132-c3656a34-a532-4273-8e7c-9e0d0f9b524a.png)
